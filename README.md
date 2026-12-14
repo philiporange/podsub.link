@@ -22,10 +22,8 @@ PodSub Links Generator creates clean, shareable pages with subscription links fo
 - Apple Podcasts
 - Overcast
 - Pocket Casts
-- Castro
-- Podcast Addict
 - Downcast
-- And many more via custom URL schemes
+- Custom apps via configurable URL schemes
 
 ## Quick Start
 
@@ -73,7 +71,7 @@ npm run build
 
 ## Development
 
-The development server (`npm run dev`) serves files from the `src/` directory on port 3000.
+The development server (`npm run dev`) serves files from the `src/` directory on port 3000 (configurable via `PORT`).
 
 ## Building for Production
 
@@ -83,12 +81,8 @@ npm run build
 
 This creates:
 - Minified HTML, CSS, and JavaScript in `build/`
-- A `app.zip` file containing all production assets
+- An `app.zip` file containing all production assets
 
 ## Deployment
 
 Deploy the contents of `build/` or extract `app.zip` to any static hosting service (GitHub Pages, Netlify, Vercel, S3, etc.).
-
-## License
-
-CC0 - No rights reserved

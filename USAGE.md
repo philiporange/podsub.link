@@ -148,6 +148,5 @@ Deploy the contents of `build/`, or unzip `app.zip`, on any static host. Both pa
 
 ## Known issues
 
-- `README.md` lists Castro and Podcast Addict as supported, but `buttons.js` defines no buttons for them; only Apple Podcasts, Overcast, Pocket Casts, Downcast and Custom exist.
 - The Apple Podcasts web link (`podcasts.apple.com/podcast?itsct=...`) and the other `webLink` entries in `buttons.js` are defined but never used by any button.
 - The build script logs errors for individual files or the zip step but does not exit non-zero.
